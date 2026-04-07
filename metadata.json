@@ -1,0 +1,5 @@
+{
+  "name": "VoxGen - AI Text to Speech",
+  "description": "A full-stack AI Text-to-Speech generator with multiple voices and user authentication.",
+  "requestFramePermissions": []
+}
